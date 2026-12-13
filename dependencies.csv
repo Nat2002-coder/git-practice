@@ -1,0 +1,9 @@
+ecosystem,package,score,vulnerabilities
+Python.package_a,95,0
+Python,package_b,45,2
+Python,package_c,70,0
+JavaScript,package_d,35,3
+JavaScript,package_e,88,0
+JavaScript,package_f,55,1
+Go,package_g,92,0
+Go,package_h,40,2
